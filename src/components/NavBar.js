@@ -26,22 +26,22 @@ export const NavBar = () => {
     }
 
     return (
-        <Navbar expand="lg" className= { scrolled ? "scrolled" : ""}>
+        <Navbar expand="md" className= { scrolled ? "scrolled" : ""}>
             <Container>
                 <Navbar.Brand href="#home">
-                    <img src={''} alt="logo" />
+                    <img src={logo} alt="logo" />
                 </Navbar.Brand>
                 <Navbar.Toggle aria-controls="basic-navbar-nav">
                     <span className="navbar-toggler-icon"></span>
                 </Navbar.Toggle>
                 <Navbar.Collapse id="basic-navbar-nav">
-                <Nav className="me-auto">
+                <Nav className="ms-auto">
                     <Nav.Link href="#home" className={activateLink === 'home' ? 'activate navbar-link' : 'navbar-link'} onClick={() => onUpdateActivateLink('home')}>Home</Nav.Link>
                     <Nav.Link href="#skills" className={activateLink === 'skills' ? 'activate navbar-link' : 'navbar-link'} onClick={() => onUpdateActivateLink('skills')}>Skills</Nav.Link>
                     <Nav.Link href="#projects" className={activateLink === 'projects' ? 'activate navbar-link' : 'navbar-link'} onClick={() => onUpdateActivateLink('projects')}>Projects</Nav.Link>
                 </Nav>
-                <span className="me-auto">
-                    <div className="social-icons">
+                <span className="navbar-text">
+                    <div className="social-icon">
                         <a href="#"><img src={navIcon1} alt="" /></a>
                         <a href="#"><img src={navIcon2} alt="" /></a>
                         <a href="#"><img src={navIcon3} alt="" /></a> 
